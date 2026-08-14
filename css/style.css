@@ -1,0 +1,15 @@
+nav{
+    background-color: black;
+    color: aliceblue;
+}
+.nav-link{
+    color: aliceblue;
+    transition: all 0.3s;
+    text-transform: uppercase;
+}
+.nav-link:hover{
+    color: blue
+}
+.navbar-brand{
+    color: aliceblue;
+}
